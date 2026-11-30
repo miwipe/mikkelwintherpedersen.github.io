@@ -9,7 +9,7 @@ for english, danish in site['translations'].items():
     assert site['translate'](english) == danish, english
 
 cases = {
-    'about.html': 'I am an Associate Professor at the Globe Institute, University of Copenhagen, and lead the Palaeo-Environmental Genomics Group. My work brings together geography, genetics and bioinformatics to reconstruct past ecosystems and explore their responses to climate and human activity.',
+    'about.html': 'I am an Associate Professor at the Globe Institute, University of Copenhagen, and lead the Paleo-Environmental Genomics Group. My work brings together geography, genetics and bioinformatics to reconstruct past ecosystems and explore their responses to climate and human activity.',
     'press.html': site['bio'],
 }
 for filename, english in cases.items():

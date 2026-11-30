@@ -3,90 +3,109 @@
     "number": 19,
     "title": "Portrait in colour",
     "group": "portraits",
-    "image": "assets/mikkel-winther-pedersen-19.jpg",
-    "download": "downloads/mikkel-winther-pedersen-19.jpg",
+    "image": "assets/mikkel-winther-pedersen-portrait-colour.jpg",
+    "download": "downloads/mikkel-winther-pedersen-portrait-colour.jpg",
     "width": 4937,
     "height": 7402,
     "credit": "Nicolai West",
-    "source": "Profile_Pictures/Mikkel-Winther-Pedersen-Portrait-FA2.jpg"
+    "source": "Profile_Pictures/Mikkel-Winther-Pedersen-Portrait-FA2.jpg",
+    "alt": "Colour portrait of Mikkel Winther Pedersen wearing glasses and a checked shirt"
   },
   {
     "number": 20,
     "title": "Portrait in black and white",
     "group": "portraits",
-    "image": "assets/mikkel-winther-pedersen-20.jpg",
-    "download": "downloads/mikkel-winther-pedersen-20.jpg",
+    "image": "assets/mikkel-winther-pedersen-portrait-black-and-white.jpg",
+    "download": "downloads/mikkel-winther-pedersen-portrait-black-and-white.jpg",
     "width": 4937,
     "height": 7402,
     "credit": "Nicolai West",
-    "source": "Profile_Pictures/Mikkel-Winther-Pedersen-Portrait-FA2sh.jpg"
+    "source": "Profile_Pictures/Mikkel-Winther-Pedersen-Portrait-FA2sh.jpg",
+    "alt": "Black-and-white portrait of Mikkel Winther Pedersen"
   },
   {
     "number": 27,
     "title": "Wide portrait",
     "group": "portraits",
-    "image": "assets/mikkel-winther-pedersen-27.jpg",
-    "download": "downloads/mikkel-winther-pedersen-27.jpg",
+    "image": "assets/mikkel-winther-pedersen-portrait-wide.jpg",
+    "download": "downloads/mikkel-winther-pedersen-portrait-wide.jpg",
     "width": 2048,
     "height": 1485,
     "credit": "Nicolai West",
-    "source": "Profile_Pictures/Mikkel-Winther-Pedersen-Portrait-LinkedIn-wide-mt-1MB.jpg"
+    "source": "Profile_Pictures/Mikkel-Winther-Pedersen-Portrait-LinkedIn-wide-mt-1MB.jpg",
+    "alt": "Wide-format portrait of Mikkel Winther Pedersen"
   },
   {
     "number": 35,
     "title": "Portrait, alternative version",
     "group": "portraits",
-    "image": "assets/mikkel-winther-pedersen-35.jpg",
-    "download": "downloads/mikkel-winther-pedersen-35.png",
+    "image": "assets/mikkel-winther-pedersen-portrait-alternative.jpg",
+    "download": "downloads/mikkel-winther-pedersen-portrait-alternative.png",
     "width": 1024,
     "height": 1536,
     "credit": "Nicolai West",
-    "source": "Profile_Pictures/Mikkel-Winther_Pedersen-Profile_no_shine.png"
+    "source": "Profile_Pictures/Mikkel-Winther_Pedersen-Profile_no_shine.png",
+    "alt": "Alternative portrait of Mikkel Winther Pedersen wearing glasses and a checked shirt"
   },
   {
     "number": 3,
     "title": "Arktisk Festival — the audience",
     "group": "events",
-    "image": "assets/mikkel-winther-pedersen-03.jpg",
-    "download": "downloads/mikkel-winther-pedersen-03.jpg",
+    "image": "assets/mikkel-winther-pedersen-arktisk-festival-2026-audience.jpg",
+    "download": "downloads/mikkel-winther-pedersen-arktisk-festival-2026-audience.jpg",
     "width": 2856,
     "height": 2142,
     "credit": "Mads Lumholt",
-    "source": "Profile_Pictures/Arktisk Festival 2026/IMG_5454.HEIC"
+    "source": "Profile_Pictures/Arktisk Festival 2026/IMG_5454.HEIC",
+    "alt": "Mikkel Winther Pedersen giving a talk to a seated audience at Arktisk Festival 2026"
   },
   {
     "number": 7,
     "title": "Arktisk Festival — on stage",
     "group": "events",
-    "image": "assets/mikkel-winther-pedersen-07-retouched.jpg",
-    "download": "downloads/mikkel-winther-pedersen-07-retouched.png",
+    "image": "assets/mikkel-winther-pedersen-arktisk-festival-2026-stage-retouched-preview.jpg",
+    "download": "downloads/mikkel-winther-pedersen-arktisk-festival-2026-stage-retouched.png",
     "width": 1672,
     "height": 941,
     "credit": "Mads Lumholt",
     "source": "Profile_Pictures/Arktisk Festival 2026/IMG_5458.HEIC",
     "edited_source": "review/photo-selection/IMG_5458-cropped-retouched-v2.png",
-    "edit_note": "Cropped and retouched."
+    "edit_note": "Cropped and retouched.",
+    "alt": "Mikkel Winther Pedersen on stage at Arktisk Festival 2026"
   },
   {
     "number": 42,
     "title": "At work",
     "group": "events",
-    "image": "assets/mikkel-winther-pedersen-42.jpg",
-    "download": "downloads/mikkel-winther-pedersen-42.jpg",
+    "image": "assets/mikkel-winther-pedersen-working-at-laptop.jpg",
+    "download": "downloads/mikkel-winther-pedersen-working-at-laptop.jpg",
     "width": 2000,
     "height": 1334,
     "credit": "",
-    "source": "Profile_Pictures/PMR57448.jpg"
+    "source": "Profile_Pictures/PMR57448.jpg",
+    "alt": "Mikkel Winther Pedersen working at a laptop"
   },
   {
     "number": 43,
     "title": "At a workshop",
     "group": "events",
-    "image": "assets/mikkel-winther-pedersen-43.jpg",
-    "download": "downloads/mikkel-winther-pedersen-43.jpg",
+    "image": "assets/mikkel-winther-pedersen-workshop.jpg",
+    "download": "downloads/mikkel-winther-pedersen-workshop.jpg",
     "width": 2000,
     "height": 1334,
     "credit": "",
-    "source": "Profile_Pictures/PMR57480.jpg"
+    "source": "Profile_Pictures/PMR57480.jpg",
+    "alt": "Mikkel Winther Pedersen seated with participants at a workshop"
+  },
+  {
+    "title": "Fieldwork in Morocco",
+    "group": "fieldwork",
+    "image": "assets/mikkel-winther-pedersen-fieldwork-morocco.jpg",
+    "download": "downloads/mikkel-winther-pedersen-fieldwork-morocco.jpg",
+    "width": 1100,
+    "height": 600,
+    "credit": "Nicolas Delgado Clausen",
+    "source": "Profile_Pictures/Mikkel_Winther_Pedersen_Morocco_Site2(14)_1100x600.jpg",
+    "alt": "Mikkel Winther Pedersen carrying coring equipment during fieldwork in Morocco"
   }
 ]
