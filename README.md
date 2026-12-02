@@ -1,6 +1,6 @@
 # Mikkel Winther Pedersen — personal homepage
 
-A bilingual, responsive static website for GitHub Pages. No JavaScript, tracking, external fonts or runtime dependencies are required.
+A bilingual, responsive static website for GitHub Pages. Content works without JavaScript or external fonts. Optional Google Analytics loads only after the visitor accepts statistics cookies.
 
 Website: https://mikkelwintherpedersen.dk/
 
@@ -28,11 +28,13 @@ Edit the source files, then regenerate the HTML:
 - `press-photos.json`: press images, descriptive alt text, dimensions, credits and source provenance
 - `seo.json`: page titles and descriptions
 - `assets/style.css`: styles
+- `assets/analytics.js`: opt-in Google Analytics and consent controls
 
 ```sh
 python3 scripts/build.py
 python3 scripts/check_languages.py
 python3 scripts/check_seo.py
+node --test scripts/check_analytics.mjs
 git diff --check
 ```
 
@@ -69,3 +71,13 @@ Each page has its own title and description, canonical URL and language-alternat
 The custom domain serves `robots.txt` at its root and points crawlers to https://mikkelwintherpedersen.dk/sitemap.xml. After deployment, use Google Search Console to submit that sitemap and inspect indexing. Search Console and external profile updates are separate account actions.
 
 Website photo filenames use lowercase, hyphen-separated names and short descriptions, for example `mikkel-winther-pedersen-fieldwork-morocco.jpg`. Group portraits use the name of the person shown. Danish and English pages share image URLs and have translated alt text. The sitemap includes displayed photos and press originals. Older published image files are retained for existing links; new pages and metadata reference the descriptive filenames. Source photographs in the separate local workspace are unchanged.
+
+## Optional visitor statistics
+
+The site uses the GA4 measurement ID `G-R56G0E8T1J`, directly through the Google tag. The separate GTM container is not installed. Every page includes the same Danish/English consent controls; accepting and rejecting have equal prominence. Google code loads only after explicit acceptance or a still-valid saved acceptance. Local previews and other hostnames never load Google Analytics.
+
+The choice is stored as `mwp-analytics-consent-v1` in localStorage for 180 days. Analytics cookies have a maximum 180-day lifetime without renewal on each visit. “Privacy and statistics” in the footer reopens the settings. Rejection, withdrawal, expiry and cross-tab withdrawal disable collection; withdrawing removes `_ga` cookies and reloads the document to unload the library. Advertising consent remains denied and Google Signals/ad personalisation are disabled in code. The Google account's separate retention and sharing settings remain managed in Analytics.
+
+A consented visit sends a standard page view. Download-link clicks also send `cv_download`, `press_photo_download` or `biography_download`, including filename and page language. Photo events include links opening the full-size image. These count clicks, not verified completed downloads. Custom names avoid duplicating the enhanced-measurement `file_download` event. Page/referrer overrides and custom link URLs omit query strings and fragments. No names, email addresses or form values are deliberately sent.
+
+Verify reporting in Google Analytics Realtime after consenting on the live site. The code and network tests verify consent behaviour and event payloads, but cannot confirm the property's reports or administrative settings without account access. `scripts/check_analytics.mjs` runs isolated consent and event tests without external requests. Browser QA additionally intercepts collection requests so test visits do not enter the property's statistics.
