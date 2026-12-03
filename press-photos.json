@@ -107,5 +107,41 @@
     "credit": "Nicolas Delgado Clausen",
     "source": "Profile_Pictures/Mikkel_Winther_Pedersen_Morocco_Site2(14)_1100x600.jpg",
     "alt": "Mikkel Winther Pedersen carrying coring equipment during fieldwork in Morocco"
+  },
+  {
+    "title": "Tustrup — discussion in the field",
+    "group": "fieldwork",
+    "image": "assets/Mikkel-Winther-Pedersen-tustrup-field-discussion.jpg",
+    "download": "downloads/Mikkel-Winther-Pedersen-tustrup-field-discussion.jpg",
+    "width": 2382,
+    "height": 2074,
+    "credit": "Shyam Ravishankar",
+    "source": "Field_work_picture/Mikkel-Winther-Pedersen-tustrup-field-discussion.jpg",
+    "alt": "Black-and-white photograph of a field discussion during sediment coring at Tustrup burial mound, Djursland, Denmark",
+    "location": "Tustrup burial mound, Djursland, Denmark"
+  },
+  {
+    "title": "Tustrup — sediment coring",
+    "group": "fieldwork",
+    "image": "assets/Mikkel-Winther-Pedersen-tustrup-sediment-coring.jpg",
+    "download": "downloads/Mikkel-Winther-Pedersen-tustrup-sediment-coring.jpg",
+    "width": 2075,
+    "height": 3130,
+    "credit": "Shyam Ravishankar",
+    "source": "Field_work_picture/Mikkel-Winther-Pedersen-tustrup-sediment-coring.jpg",
+    "alt": "Black-and-white photograph of sediment coring equipment being started at Tustrup burial mound, Djursland, Denmark",
+    "location": "Tustrup burial mound, Djursland, Denmark"
+  },
+  {
+    "title": "Tustrup — field notes",
+    "group": "fieldwork",
+    "image": "assets/Mikkel-Winther-Pedersen-tustrup-field-notes.jpg",
+    "download": "downloads/Mikkel-Winther-Pedersen-tustrup-field-notes.jpg",
+    "width": 2075,
+    "height": 3130,
+    "credit": "Shyam Ravishankar",
+    "source": "Field_work_picture/Mikkel-Winther-Pedersen-tustrup-field-notes.jpg",
+    "alt": "Black-and-white photograph of the field team examining equipment and recording notes during sediment coring at Tustrup burial mound, Djursland, Denmark",
+    "location": "Tustrup burial mound, Djursland, Denmark"
   }
 ]
